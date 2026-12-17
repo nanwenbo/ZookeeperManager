@@ -1,0 +1,21 @@
+{
+  "name": "zk-manager",
+  "productName": "ZooKeeper Manager",
+  "version": "1.0.0",
+  "description": "Windows 桌面版 ZooKeeper 管理工具",
+  "main": "main.js",
+  "author": "okay",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "dist:mac": "electron-packager . \"ZooKeeper Manager\" --platform=darwin --arch=x64 --out=dist/mac --overwrite --app-bundle-id=com.okay.zkmanager --app-version=1.0.0 --app-category-type=public.app-category.developer-tools --ignore=\"^/dist\" --ignore=\"^/.screenshots\" --ignore=\"^/.git\" --ignore=\"^/.trae\" --ignore=\"package-lock.json\" --ignore=\"^/README.md\" && electron-packager . \"ZooKeeper Manager\" --platform=darwin --arch=arm64 --out=dist/mac --overwrite --app-bundle-id=com.okay.zkmanager --app-version=1.0.0 --app-category-type=public.app-category.developer-tools --ignore=\"^/dist\" --ignore=\"^/.screenshots\" --ignore=\"^/.git\" --ignore=\"^/.trae\" --ignore=\"package-lock.json\" --ignore=\"^/README.md\""
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.0"
+  },
+  "dependencies": {
+    "node-zookeeper-client": "^1.2.1"
+  }
+}
